@@ -2,9 +2,9 @@
 
 ## Período
 
-**Início:**
+**Início:** 07/11/2019 
 
-**Fim:**
+**Fim:** 21/11/2019
 
 ## Discussão
 

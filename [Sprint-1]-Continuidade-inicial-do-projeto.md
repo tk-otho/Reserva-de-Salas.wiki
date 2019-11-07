@@ -19,8 +19,8 @@ Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 
 ## Histórias concluídas
 
-IssueId|Histórias de usuário|Pontuação|Responsável(eis)|Situação
--------|--|--------------------|---------|----------------|--------
+Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
+-----|--|--|--------------------|---------|----------------|--------
 
 ## Histórias pendentes
 

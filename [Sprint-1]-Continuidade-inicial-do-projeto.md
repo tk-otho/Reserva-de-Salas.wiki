@@ -14,15 +14,15 @@
 
 ## Histórias de usuário
 
-Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
---|--------------------|---------|----------------|--------
+Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
+-----|--|--------------------|---------|----------------|--------
 
 ## Histórias concluídas
 
-Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
---|--------------------|---------|----------------|--------
+IssueId|Histórias de usuário|Pontuação|Responsável(eis)|Situação
+-------|--|--------------------|---------|----------------|--------
 
 ## Histórias pendentes
 
-Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
---|--------------------|---------|----------------|--------
+Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
+-----|--|--------------------|---------|----------------|--------

@@ -3,11 +3,13 @@
 ## Período
 
 **Início:**
+
 **Fim:**
 
 ## Discussão
 
-**ScrumMaster:**
+**ScrumMaster:** Otho Teixeira Komatsu
+**Project Owner:** Giordano Süffert Monteiro
 
 ## Histórias de usuário
 

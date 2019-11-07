@@ -20,7 +20,7 @@ Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 ## Histórias concluídas
 
 Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
------|--|--|--------------------|---------|----------------|--------
+-----|--|--------------------|---------|----------------|--------
 
 ## Histórias pendentes
 

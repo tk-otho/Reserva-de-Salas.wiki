@@ -6,16 +6,15 @@
 
 **Fim:**    21/11/2019
 
-Nessa Sprint, foi deliberado em reunião entre os integrantes a realização de uma meta de 2 features de +2 pontos cada, cada qual encarregada por uma dupla. 
-
-Nessa Sprint, o foco seria tanto o aprendizado e familiarização dos membros com o Rails, tendo a quantidade de pontos visada a mínima. Desse modo, foi encarregado para próxima Sprint as features mais complexas. 
-
 ## Discussão
 
 **ScrumMaster:** Otho Teixeira Komatsu
 
 **Project Owner:** Giordano Süffert Monteiro
-Na 
+
+Nessa Sprint, foi deliberado em reunião entre os integrantes a realização de uma meta de 2 features de +2 pontos cada, cada qual encarregada por uma dupla. 
+
+Nessa Sprint, o foco seria tanto o aprendizado e familiarização dos membros com o Rails, tendo a quantidade de pontos visada a mínima. Desse modo, foi encarregado para próxima Sprint as features mais complexas. 
 
 ## Histórias de usuário
 

@@ -30,3 +30,7 @@ Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 
 Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 -----|--|--------------------|---------|----------------|--------
+
+## Dificuldades
+
+- Instalação e configuração do SGBD local para execução do programa localmente(Postgre).

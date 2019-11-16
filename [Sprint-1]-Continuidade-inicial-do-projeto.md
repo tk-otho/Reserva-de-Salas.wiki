@@ -23,8 +23,9 @@ Nessa Sprint, o foco seria tanto o aprendizado e familiarização dos membros co
 ## Histórias concluídas
 
 Issue|Id|Histórias de usuário|Pontuação|Responsável(eis)|Situação
-09   |1 | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| 08 |2
-Como um administrador, para que não existam conflitos de horário nas reservas, eu gostaria de ver as solicitações que possuem conflito de horários e escolher qual será aprovada.|
+09   |1 | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| Concluído
+
+08 |2| Como um administrador, para que não existam conflitos de horário nas reservas, eu gostaria de ver as solicitações que possuem conflito de horários e escolher qual será aprovada.|
 2+ | 
 Giordano e Hevelyn
 

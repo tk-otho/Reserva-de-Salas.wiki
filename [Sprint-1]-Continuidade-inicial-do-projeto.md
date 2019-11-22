@@ -34,7 +34,7 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 
 Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 -----|--------------------|---------|----------------|--------
-09   | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| Doing
+09   | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| Done
 08   | Como um administrador, para que não existam conflitos de horário nas reservas, eu gostaria de ver as solicitações que possuem conflito de horários e escolher qual será aprovada.| 2+ | Giordano e Hevelyn| Doing
 
 ## Histórias pendentes
@@ -51,4 +51,4 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 ## Dificuldades
 
 - Instalação e configuração do SGBD local para execução do programa localmente(Postgre).
-- Escolha da forma de implementação e ferramentas a fim de cumprir a funcionalidade requerida.
+- Escolha da forma de implementação e ferramentas a fim de cumprir a funcionalidade requerida(Issue 08).

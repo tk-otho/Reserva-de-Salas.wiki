@@ -45,3 +45,5 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 
 
 ## Dificuldades
+#### Feature: Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação:
+- Integração de novos testes. O campo "status" não era considerado nos steps dos testes anteriores, logo o campo possuia valor 0 como default. No entanto, no novo teste criado, era verificado apenas status com valor 1,2 ou 3, gerando exceção caso contrário. Solução, definir valor default como 1.

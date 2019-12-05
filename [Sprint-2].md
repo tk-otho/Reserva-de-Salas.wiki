@@ -21,29 +21,35 @@ Otho Teixeira Komatsu               | 17/0020142
 
 **Project Owner:** Igor Bispo de Moraes
 
-Meta decidida numa reunião: concluir 2 features de +2 pontos, 1 por dupla, na 2ª Sprint.
+## Meta decidida numa reunião
+Concluir 2 features de +2 pontos, 1 por dupla, na 2ª Sprint.
 
-Após a familiarização dos membros com o Rails e realização das features 8 e 9 na Sprint 1, realizaremos na Sprint 2 a conclusão das features 5 e 6, um pouco mais complexas que as anteriores, dado que os integrantes já possuem maior habilidade com a ferramenta. 
+Após a familiarização dos membros com o Rails pela realização das features 8 e 9 na Sprint 1, realizar na Sprint 2 a conclusão das features 5 e 6, um pouco mais complexas que as anteriores, dado que os integrantes já possuem maior habilidade com a ferramenta. 
 
 
 # Histórias de usuário
 
 Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 -----|--------------------|---------|----------------|--------
-09   | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| Done
-08   | Como um administrador, para que não existam conflitos de horário nas reservas, eu gostaria de ver as solicitações que possuem conflito de horários e escolher qual será aprovada.| 2+ | Giordano e Hevelyn| Done
+09   | Como um administrador, para que eu possa ter um controle da agenda do dia, eu gostaria de visualizar todas as reservas feitas para o dia atual | 2+ | Breno e Igor| Done - Sprint 1
+08   | Como um administrador, para que não existam conflitos de horário nas reservas, eu gostaria de ver as solicitações que possuem conflito de horários e escolher qual será aprovada.| 2+ | Giordano e Hevelyn| Done - Sprint 1
 07   | Como um usuário do sistema, para que eu possa solicitar uma nova reserva, eu gostaria de receber uma notificação caso uma reserva minha tenha sido cancelada | 2+ | | TODO
-06   | Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação | 2+ | Otho e Breno | In Progress
-05   | Como um usuário cadastrado, para que não existam conflitos nas reservas, eu gostaria de saber os horários disponíveis para uma sala.| 2+ | Giordano e Igor | In Progress
+06   | Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação | 2+ | Otho e Breno | Done - Sprint 2
+05   | Como um usuário cadastrado, para que não existam conflitos nas reservas, eu gostaria de saber os horários disponíveis para uma sala.| 2+ | Giordano e Igor | Done - Sprint 2
 04   | Como um administrador autenticado, para que eu possa reservar salas, eu gostaria de poder reservar salas sem precisar fazer uma solicitação.| 2+ |  | TODO
 03   | Como um usuário cadastrado, para que eu tenha as permissões corretas dentro do sistema, eu gostaria de receber um email de confirmação do meu cadastro.| 2+ |  | TODO
 02   | Como um usuário não autenticado, para que eu possa utilizar o sistema, eu gostaria de me cadastrar com meu e-mail institucional.| 2+ |  | TODO
 
-## Histórias concluídas
+## Histórias concluídas nesta Sprint
 
+Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
+-----|--------------------|---------|----------------|--------
+06   | Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação | 2+ | Otho e Breno | Done
+05   | Como um usuário cadastrado, para que não existam conflitos nas reservas, eu gostaria de saber os horários disponíveis para uma sala.| 2+ | Giordano e Igor | Done
 
-
+## Pontos acumulados (Sprints 1 e 2)
+#### 8 pontos.
 
 ## Dificuldades
-#### Feature: Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação:
+#### Feature 6: Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação:
 - Integração de novos testes. O campo "status" não era considerado nos steps dos testes anteriores, logo o campo possuia valor 0 como default. No entanto, no novo teste criado, era verificado apenas status com valor 1,2 ou 3, gerando exceção caso contrário. Solução, definir valor default como 1.

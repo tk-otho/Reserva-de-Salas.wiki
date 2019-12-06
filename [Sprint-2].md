@@ -11,7 +11,7 @@
 Hevelyn Sthefany Lima de Carvalho   | 17/0059031 
 Igor Bispo de Moraes                | 17/0050432 
 Giordano Süffert Monteiro           | 17/0011160  
-Breno Augusto Fatureto de Bortolli   | 17/0007014  
+Breno Augusto Fatureto de Bortolli  | 17/0007014  
 Otho Teixeira Komatsu               | 17/0020142 
 ```
 

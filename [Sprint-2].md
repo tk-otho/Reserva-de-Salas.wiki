@@ -54,6 +54,8 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 #### Feature 6: Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação:
 - Integração de novos testes. O campo "status" não era considerado nos steps dos testes anteriores, logo o campo possuia valor 0 como default. No entanto, no novo teste criado, era verificado apenas status com valor 1,2 ou 3, gerando exceção caso contrário. Solução, definir valor default como 1.
 
+#### Feature 5: Como um usuário cadastrado, para que não existam conflitos nas reservas, eu gostaria de saber os horários disponíveis para uma sala:
+- Característica da linguagem ruby que, quando populadas todas as chaves de um hash com uma mesma variável array, se passado somente um array era criada somente uma cópia dessa variável e todas as chaves teriam como elemento a referência para ela, de forma que modificar o conteúdo de uma chave modificaria de todas as outras. Solução, popular com uma duplicação dessa variável.
 
 ## Metas para próxima Sprint(3)
 Refatoração e documentação do código. Adequar o código aos seguintes pontos:

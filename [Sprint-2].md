@@ -53,3 +53,13 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 ## Dificuldades
 #### Feature 6: Como um usuário autenticado, para que eu saiba se meu pedido foi aceito, eu gostaria de ver o status da minha solicitação:
 - Integração de novos testes. O campo "status" não era considerado nos steps dos testes anteriores, logo o campo possuia valor 0 como default. No entanto, no novo teste criado, era verificado apenas status com valor 1,2 ou 3, gerando exceção caso contrário. Solução, definir valor default como 1.
+
+
+## Metas para próxima Sprint(3)
+Refatoração e documentação do código. Adequar o código aos seguintes pontos:
+- Complexidade ciclomática < 10 por método
+- ABC Score < 20 por método
+- Cobertura dos testes (RSpec) > 90%
+- Happy Path e Sad Path nas features do Cucumber
+- Documetação do código com RDoc
+

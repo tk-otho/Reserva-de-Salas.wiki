@@ -61,7 +61,7 @@ Método|Cobertura antiga|Cobertura nova
 
 ### RDoc (ABC Score < 20)
 Métodos documentados
------
+|---|
 
 ## Pontos acumulados (Sprints 1 e 2)
 #### 8 pontos.

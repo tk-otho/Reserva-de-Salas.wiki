@@ -47,7 +47,7 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 
 ### Saikuro (Complexidade ciclomática < 10)
 Método|Complexidade ciclomática antiga|Complexidade ciclomática nova
-|Nenhum|--------|--------|
+Nenhum|||
 -----|--------------------|-------------------
 ### Rubycritic (ABC Score < 20)
 Método|ABC Score Antigo|ABC Score Novo

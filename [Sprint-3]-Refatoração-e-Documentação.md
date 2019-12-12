@@ -71,7 +71,7 @@ appointments_controller.rb
 today_appointments_controller.rb
 rooms_available_controller.rb
 rooms_helper.rb
-tpday_appointments_helper.rb
+today_appointments_helper.rb
 rooms_available_helper.rb
 README.rdoc
 

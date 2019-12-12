@@ -50,14 +50,14 @@ Método|Complexidade ciclomática antiga|Complexidade ciclomática nova
 -----|--------------------|-------------------
 Nenhum|------|------
 
-File path: /saikuro 
+**File path:** /saikuro 
 
 ### Rubycritic (ABC Score < 20)
 Método|ABC Score Antigo|ABC Score Novo
 -----|------|-------
 rooms_available_controller#show|32|19
 
-File path: /tmp/rubycritic 
+**File path:** /tmp/rubycritic 
 
 ### SimpleCov (Cobertura dos testes RSpec > 90%)
 Cobertura total antiga|Cobertura total nova
@@ -68,7 +68,7 @@ Cobertura total antiga|Cobertura total nova
 Arquivo documentado|Método
 |---|----
 
-File path: /doc
+**File path:** /doc
 
 ## Pontos acumulados (Sprints 1 e 2)
 #### 8 pontos.

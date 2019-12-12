@@ -51,18 +51,17 @@ Método|Complexidade ciclomática antiga|Complexidade ciclomática nova
 Nenhum|------|------
 ### Rubycritic (ABC Score < 20)
 Método|ABC Score Antigo|ABC Score Novo
------|--------------------|---------
+rooms_available_controller#show|32|19
 
 ### SimpleCov (Cobertura dos testes RSpec > 90%)
 Cobertura total antiga|Cobertura total nova
 -----|--------------------
+95.39%|95.39%
 
-Método|Cobertura antiga|Cobertura nova
------|--------------------|---------
 
-### RDoc (ABC Score < 20)
-Métodos documentados
-|---|
+### RDoc
+Arquivo documentado|Método
+|---|----
 
 ## Pontos acumulados (Sprints 1 e 2)
 #### 8 pontos.

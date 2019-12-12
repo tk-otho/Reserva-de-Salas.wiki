@@ -65,8 +65,9 @@ Cobertura total antiga|Cobertura total nova
 95.39%|95.39%
 
 ### RDoc
-Arquivo documentado|Método
-|---|----
+Arquivos documentados (inclui todos os métodos nele presentes)
+|---|
+rooms_available_helper.rb
 
 **File path:** /doc
 

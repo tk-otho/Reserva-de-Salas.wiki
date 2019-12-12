@@ -74,3 +74,5 @@ Arquivo documentado|Método
 #### 8 pontos.
 
 ## Dificuldades
+
+* Correção de teste rspec errôneos da sprint passada e correção de elementos utilizados por outros testes já realizados que haviam sido alterados durante a sprint2, o que gerou mais trabalho do que a refatoração do código esperada para essa etapa.

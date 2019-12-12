@@ -67,7 +67,13 @@ Cobertura total antiga|Cobertura total nova
 ### RDoc
 Arquivos documentados (inclui todos os métodos nele presentes)
 |---|
+appointments_controller.rb
+today_appointments_controller.rb
+rooms_available_controller.rb
+rooms_helper.rb
+tpday_appointments_helper.rb
 rooms_available_helper.rb
+README.rdoc
 
 **File path:** /doc
 

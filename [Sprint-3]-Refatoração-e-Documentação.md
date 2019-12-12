@@ -49,6 +49,8 @@ Issue|Histórias de usuário|Pontuação|Responsável(eis)|Situação
 Método|Complexidade ciclomática antiga|Complexidade ciclomática nova
 -----|--------------------|-------------------
 Nenhum|------|------
+
+#####File path: /saikuro 
 ### Rubycritic (ABC Score < 20)
 Método|ABC Score Antigo|ABC Score Novo
 -----|------|-------

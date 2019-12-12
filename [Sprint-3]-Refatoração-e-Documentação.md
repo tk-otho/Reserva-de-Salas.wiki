@@ -51,6 +51,7 @@ Método|Complexidade ciclomática antiga|Complexidade ciclomática nova
 Nenhum|------|------
 ### Rubycritic (ABC Score < 20)
 Método|ABC Score Antigo|ABC Score Novo
+-----|------|-------
 rooms_available_controller#show|32|19
 
 ### SimpleCov (Cobertura dos testes RSpec > 90%)
